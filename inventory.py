@@ -1,0 +1,1 @@
+robots = [("learnrob1.local", {"ssh_user": "krasi"})]
